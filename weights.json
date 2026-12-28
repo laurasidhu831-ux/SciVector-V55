@@ -1,0 +1,82 @@
+{
+  "SciVector_Core/Artisan_IV_Neural/03_models/v41a_mscale.pt": {
+    "sha256": "cb9241d6b6b4a75fa1b7e975ea8b5b62f6f7e3c6b865c8d16ae6519aa9371d43",
+    "bytes": 9805892,
+    "tensors": 151
+  },
+  "SciVector_Core/Artisan_IV_Neural/03_models/v41b_matbnd.pt": {
+    "sha256": "9cb7e0f9c88abe7cfb8e4cb4e0241ff1b16239b103bcadc4dfa9dd454ce7f78d",
+    "bytes": 10648584,
+    "tensors": 149
+  },
+  "SciVector_Core/Artisan_IV_Neural/03_models/v41c_shading.pt": {
+    "sha256": "ad7b847d4fef6af540ce4639cbd425d78defd7dc5a4f1d14dc6738ecfb5b2277",
+    "bytes": 10474354,
+    "tensors": 128
+  },
+  "SciVector_Core/Artisan_IV_Neural/03_models/v42b_affinity.pt": {
+    "sha256": "53e6ad6c123a6a20a061a282f268851071db6ad3bbc89bacaf975384195589e2",
+    "bytes": 593028,
+    "tensors": 70
+  },
+  "SciVector_Core/Artisan_V_Redraw/models/v52_general_frontend.pt": {
+    "sha256": "c585c0a8c842f9e65f8c7d42997311ecb8865391d4482321300293c293e1532f",
+    "bytes": 9308188,
+    "tensors": 203
+  },
+  "SciVector_Core/models/subpixel_vector_net_v2.pt": {
+    "sha256": "64d8a4f22f6e477a14e9c826d84be37d08c793ce0ab40cb4209d662b789a2c23",
+    "bytes": 3737528,
+    "tensors": 74
+  },
+  "SciVector_Labs/Neural_Redraw_Lab/02_object/checkpoints/obj_contour_v5_best.pt": {
+    "sha256": "62e07fd6d5c66a5cb86a8c2d2413ec4f7c8be2492623cde12c5b8e8bbd28ab22",
+    "bytes": 6894718,
+    "tensors": 218
+  },
+  "SciVector_Labs/Neural_Redraw_Lab/04_microstructure/checkpoints/micro_net_v5_best.pt": {
+    "sha256": "fe258934d8968335a69f913752bda7fbbae75a15865306a7aff173b86d20416a",
+    "bytes": 7416740,
+    "tensors": 167
+  },
+  "refine/round1/round1.pt": {
+    "sha256": "1eaa511ddf3961ec68a6c6b0fa3d5d27722202f3ed455c556c0f81c00e676de9",
+    "bytes": 9308124,
+    "tensors": 203
+  },
+  "refine/round2/detail.pt": {
+    "sha256": "1b0642443479e2080e558c85a2a79b36d6fd8b443dba030dc9fa796ca166b9fa",
+    "bytes": 133202,
+    "tensors": 16
+  },
+  "refine/round3/flat11/trace.pt": {
+    "sha256": "85e37cd5e83c671e6b6e51ae58cfef8725e859be2eb06a871d59eab6b7cb7b7a",
+    "bytes": 120248,
+    "tensors": 10
+  },
+  "refine/round3/flat12/relations.pt": {
+    "sha256": "bd86ca433a8e920e236bae77e8cc4be97c17b34f95d4677fd3617bf3bccb76b1",
+    "bytes": 28128,
+    "tensors": 18
+  },
+  "refine/round3/flat13/scene.pt": {
+    "sha256": "5f390e1c01b5c0cbd88ffeeea0825e00bc7137b11c82672169b2e90882ca92f5",
+    "bytes": 28634,
+    "tensors": 20
+  },
+  "refine/round3/flat14/scene14.pt": {
+    "sha256": "8084962908e22ae9aab59d8e7ae96e5620ebddde644f459236dc619e6e247eda",
+    "bytes": 28634,
+    "tensors": 20
+  },
+  "refine/round3/flat15/separate.pt": {
+    "sha256": "83ec9c90ddcf43138e44dfebb5650cb8a445ed9ba719984a5ed7b1cfb9532b9e",
+    "bytes": 63148,
+    "tensors": 14
+  },
+  "refine/round3/r3.pt": {
+    "sha256": "74d453506a660ad7cd6436dc88eee51d07b76699f602edfe501514b76d91603a",
+    "bytes": 377554,
+    "tensors": 22
+  }
+}

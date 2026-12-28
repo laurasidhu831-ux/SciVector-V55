@@ -1,0 +1,43 @@
+"""Unified Neural Redraw Lab shared package."""
+from .contract import (
+    A4_ROOT,
+    CORE_ROOT,
+    DATASET_V4_DIR,
+    DEFAULT_PYTHON,
+    ENV_V401,
+    ENV_V42A2_ALL,
+    LAB_ROOT,
+    NRL_SCHEMA_VERSION,
+    V2_CKPT_PATH,
+    V42A2_BIN_PATH,
+    TrainingLogger,
+    check_pure_vector_svg,
+    hann_tile_infer,
+    load_nrl_checkpoint,
+    run_fixed_v42a2_from_preds,
+    save_nrl_checkpoint,
+    sha256_file,
+)
+from .mps_queue import MPSQueueGuard, probe_system_resources
+
+__all__ = [
+    "A4_ROOT",
+    "CORE_ROOT",
+    "DATASET_V4_DIR",
+    "DEFAULT_PYTHON",
+    "ENV_V401",
+    "ENV_V42A2_ALL",
+    "LAB_ROOT",
+    "NRL_SCHEMA_VERSION",
+    "V2_CKPT_PATH",
+    "V42A2_BIN_PATH",
+    "TrainingLogger",
+    "check_pure_vector_svg",
+    "hann_tile_infer",
+    "load_nrl_checkpoint",
+    "run_fixed_v42a2_from_preds",
+    "save_nrl_checkpoint",
+    "sha256_file",
+    "MPSQueueGuard",
+    "probe_system_resources",
+]
